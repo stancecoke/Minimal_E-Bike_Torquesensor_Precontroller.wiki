@@ -16,7 +16,7 @@ Lade die Treiber herunter: [Download-Link](https://github.com/digistump/Digistum
 Lade Arduino herunter : [Download-Link](https://www.arduino.cc/download_handler.php)
 - Öffne den Windows-Explorer (Windows-Taste + e). 
 - Klicke doppelt auf den Ordner "Downloads" 
-- Klicke doppelt auf die Datei "arduino-xxx-windows.exe" "Statt dem xxx steht im Dateinamen die Versionsnummer) und bestätige jeweils die Anfragen des Installers.
+- Klicke doppelt auf die Datei "arduino-xxx-windows.exe" (Statt dem xxx steht im Dateinamen die Versionsnummer) und bestätige jeweils die Anfragen des Installers.
 
 ### 3. Herunterladen des Programmes für den METOP
 Lade METOP herunter : [Download-Link](https://github.com/stancecoke/Minimal_E-Bike_Torquesensor_Precontroller/archive/master.zip)
