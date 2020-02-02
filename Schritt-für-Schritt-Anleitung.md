@@ -32,7 +32,7 @@ Lade METOP herunter : [Download-Link](https://github.com/stancecoke/Minimal_E-Bi
 
 ### 5. Digistump zu Boardverwalter hinzufügen
 - Klicke in der Arduino IDE ganz oben in der Menüleiste auf "Werkzeuge", gehe mit der Maus zu "Board..." und klicke dann ganz oben auf "Boardverwalter" 
-- Scolle in dem erscheinenden Fenster runter bis zu dem Eintrag "Digistump AVR Board", gehe mit der Maus über diesen Eintrag und klicke auf "Installieren"
+- Scrolle in dem erscheinenden Fenster runter bis zu dem Eintrag "Digistump AVR Board", gehe mit der Maus über diesen Eintrag und klicke auf "Installieren"
 
 ### 6. Digispark als Board auswählen
 - Klicke in der Arduino IDE ganz oben in der Menüleiste auf "Werkzeuge", gehe mit der Maus zu "Board...", scrolle bis zum Eintrag "Digispark (default 16,5MHz)" Damit ist alles fertig eingerichtet.
