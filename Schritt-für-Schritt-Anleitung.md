@@ -24,7 +24,7 @@ Lade METOP herunter : [Download-Link](https://github.com/stancecoke/Minimal_E-Bi
 - Klicke doppelt auf den Ordner "Downloads" 
 - Klicke doppelt auf die Datei "Minimal_E-Bike_Torquesensor_Precontroller-master.zip"
 - Klicke doppelt auf "Minimal_E-Bike_Torquesensor_Precontroller-master"
-- Klicke doppelt auf "FC_fuer_Arme.ino" Die Arduino IDE öffnet sich und fragt, ob Order angelet und Datei verschoben werden soll, bestätige mit "OK"
+- Klicke doppelt auf "FC_fuer_Arme.ino" Die Arduino IDE öffnet sich und fragt, ob Order angelegt und Datei verschoben werden soll, bestätige mit "OK"
 
 ### 4. Pfad zu Digistump in die Voreinstellungen der Arduino IDE eintragen
 - Klicke in der Arduino IDE ganz oben in der Menüliste auf "Datei" und dann auf "Voreinstellungen
