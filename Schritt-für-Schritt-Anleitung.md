@@ -38,7 +38,7 @@ Lade METOP herunter : [Download-Link](https://github.com/stancecoke/Minimal_E-Bi
 - Klicke in der Arduino IDE ganz oben in der Menüleiste auf "Werkzeuge", gehe mit der Maus zu "Board...", scrolle bis zum Eintrag "Digispark (default 16,5MHz)" und klicke darauf. Damit ist alles fertig eingerichtet.
 
 ### 7. Hochladen des Programms auf den Digispark
-- Klicke in der Ardunio IDE unterhalb der Menüleiste auf den grünen Pfeil nach rechts. Nach einiger Zeit erscheint unten in dem schwarzen Fenster in oranger Schrift die Meldung "Plug in device now... (will timeout in 60 seconds)"
+- Klicke in der Ardunio IDE oben links unterhalb der Menüleiste auf den grünen Pfeil nach rechts. Nach einiger Zeit erscheint unten in dem schwarzen Fenster in oranger Schrift die Meldung "Plug in device now... (will timeout in 60 seconds)"
 - Stecke jetzt den Digispark in einen USB-Anschluß des Computers. Nach einiger Zeit erscheint die Meldung ">> Micronucleus done. Thank you!"
 
 Geschafft :-)
