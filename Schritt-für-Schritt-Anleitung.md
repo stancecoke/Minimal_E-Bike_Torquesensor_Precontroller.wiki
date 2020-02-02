@@ -3,7 +3,7 @@ Das Poti zur Einstellung der Unterstützung sollte ca. 1kOhm haben und zum Flash
 
 Um das Programm auf den Digispark zu bekommen, sind wenige Schritte erforderlich. Diese Anleitung ist für Windows 10.
 
-### 1. Herunterladen der Digispark-Treiber.
+### 1. Herunterladen und Installieren der Digispark-Treiber.
 Lade die Treiber herunter: [Download-Link](https://github.com/digistump/DigistumpArduino/releases/download/1.6.7/Digistump.Drivers.zip)
 - Öffne den Windows-Explorer (Windows-Taste + e). 
 - Klicke doppelt auf den Ordner "Downloads" 
