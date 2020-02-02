@@ -1,5 +1,5 @@
 ## METOP - Minimal E-Bike Torquesensor Precontroller
-Das Poti zur Einstellung der Unterstützung sollte ca. 1kOhm haben und zum Flashen ganz aufgedreht sein. 
+Das Poti zur Einstellung der Unterstützung sollte ca. 1kOhm haben und zum Flashen entweder nicht angeschlossen oder ganz aufgedreht sein. 
 
 Um das Programm auf den Digispark zu bekommen, sind wenige Schritte erforderlich. Diese Anleitung ist für Windows 10.
 
