@@ -27,7 +27,7 @@ Lade METOP herunter : [Download-Link](https://github.com/stancecoke/Minimal_E-Bi
 - Klicke doppelt auf "FC_fuer_Arme.ino" Die Arduino IDE öffnet sich und fragt, ob Order angelegt und Datei verschoben werden soll, bestätige mit "OK"
 
 ### 4. Pfad zu Digistump in die Voreinstellungen der Arduino IDE eintragen
-- Klicke in der Arduino IDE ganz oben in der Menüliste auf "Datei" und dann auf "Voreinstellungen
+- Klicke in der Arduino IDE ganz oben in der Menüliste auf "Datei" und dann auf "Voreinstellungen"
 - in dem erscheinenden Fenster trage in das Feld "Zusätzliche Bordverwalter-URLs" die Adresse "http://digistump.com/package_digistump_index.json" ein und klicke auf "OK"
 
 ### 5. Digistump zu Boardverwalter hinzufügen
